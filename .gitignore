@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+*.log
+yae_timer_settings.json
+yae_charge_coords.json
+_odette_chime.wav
+_yae_chime.wav
