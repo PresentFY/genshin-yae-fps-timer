@@ -106,3 +106,6 @@ In Genshin Impact, playing at higher framerates (like 116, 120, 177, or 384 FPS)
 pip install -r requirements.txt
 python yae_fps_timer.py
 ```
+
+
+*Built with AI-assisted coding; all timing logic, HUD design, and in-game testing were directed and verified by me.*
